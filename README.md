@@ -26,7 +26,14 @@ mkdir -p ~/.copilot/skills
 cp -R essential-skills/skills/* ~/.copilot/skills/
 ```
 
+## npx skills (any agent)
+```shell
+npx skills add sweet2honey/essential-skills -s dialogue-reflection
+```
+Add `-g` for a user-level install, `-a <agent>` to target a specific agent, `--copy` to copy instead of symlink.
+
 These commands copy every skill in this repository, such as `code-study-roadmap`, `daily-word-card`, and `philosophy-puffer`, into a GitHub Copilot-aware folder.
+
 
 
 # What's inside
@@ -34,3 +41,4 @@ These commands copy every skill in this repository, such as `code-study-roadmap`
 2. **daily-word-card** - Generates 2 to 4 compact study-card examples for an English word or short phrase, centered on everyday verb-object phrases with Chinese translations.
 3. **cpp-standard-audit** - Analyzes C++ source for standard-compliance issues, undefined behavior, and cross-standard-version differences.
 4. **philosophy-puffer** - Rewrites short text into dense, theory-flavored pseudo-philosophical prose with adjustable intensity and styles like Hegelian, Lacanian, or academic-bluff.
+5. **dialogue-reflection** - 将与 AI 的对话导出（ChatGPT/Claude 等 Markdown 导出）提炼成「思想自传」式精读笔记，保留想法演化过程、关键论据与引用来源。
